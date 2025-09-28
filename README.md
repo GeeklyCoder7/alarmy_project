@@ -7,7 +7,7 @@ This Flutter project implements a configurable notification system that plays an
 ## Project Setup Instructions
 
 1. **Clone the repository:**
-   git clone https://github.com/yourusername/configurable-alarm-notification.git
+   git clone https://github.com/GeeklyCoder7/alarmy_project.git
 
 2. **Navigate to the project directory:**
    cd alarmy
